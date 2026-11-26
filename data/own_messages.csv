@@ -1,0 +1,41 @@
+text,label
+"Due to a defect in the bike, I had to return it after only using it for 10 minutes instead of the original 60 minutes. Can I get a refund?",billing
+"I accidentally left it parked near the station instead of returning it to the holder, and I was charged $1,000. What should I do?",billing
+"I canceled my membership, but the money went out the next month as well.",billing
+"This amount does not apply the student discount.",billing
+"I want to receive my receipt again",billing
+"I wanted to change my payment card, but the payment failed.",billing
+"Can I pay for my friend’s items as well?",billing
+"Why is it so expensive?",billing
+"What is your pricing policy?",billing
+"I rented a bicycle, but the battery is low, so I have to return it 10 minutes after I rented it.",bike_fault
+"The bike may be locked and will not move.",bike_fault
+"The bicycle bell doesn't ring. There was a dangerous situation, but I managed to avoid people.",bike_fault
+"The handle is bent",bike_fault
+"The saddle heieght is not fixed.",bike_fault
+"The front basket is brokon.",bike_fault
+"The tire is flat",bike_fault
+"The chain makes a loud noise",bike_fault
+"brakes dont work",bike_fault
+"I rented it at Lakeshore, but when I tried to return it at the park, I couldn't return it.",bike_fault
+"I always rent bikes at lakeshore, but the sanitary condition of the bikes is really bad.",station
+"The rental office map said there were bicycles, but in reality there were none.",station
+"The rentel office is closed due to construction.",station
+"I clearly returned it, but it shows in the app as not being returned.",station
+"Card is not read at the kiosk",station
+"Is there any news about additional rental locations planned? I wish there was a rental shop near my house",station
+"The stand is broken",station
+"I changed my phone number. Can I change my number?",account
+"I can't log in and it says the account doesn't exist.",account
+"My original email account was hacked, so I changed it to a new email. However, I cannot change my password because I cannot access my original email address.",account
+"I don’t receive a verification text",account
+"Can I change the spelling of my name? I wrote it wrong by mistake",account
+"How do I cancel my account?",account
+"Can I add a family account? I want my child to use my card.",account
+"The app is showing someone else’s information rather than my own.",account
+"cant sign in",account
+"Can you provide more bicycle for kids in the lakeshore station?",station
+"Can I return my bike else where?",station
+"I left my gloves in the station",station
+"Can I use my company card to pay for my bike rental?",billing
+"Can my family use my account?",account
