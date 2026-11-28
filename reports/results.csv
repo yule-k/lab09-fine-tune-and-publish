@@ -1,0 +1,37 @@
+n,seed,method,accuracy,macro_f1
+50,42,most common,0.2875,0.1117
+50,42,tfidf,0.7167,0.713
+50,42,head only,0.6417,0.6119
+50,42,full fine-tune,0.5083,0.3817
+100,42,most common,0.2875,0.1117
+100,42,tfidf,0.8458,0.846
+100,42,head only,0.7708,0.7679
+100,42,full fine-tune,0.8167,0.8117
+300,42,most common,0.2875,0.1117
+300,42,tfidf,0.8667,0.8678
+300,42,head only,0.8333,0.8381
+300,42,full fine-tune,0.9167,0.9202
+50,1,most common,0.2875,0.1117
+50,1,tfidf,0.6458,0.6333
+50,1,head only,0.725,0.7216
+50,1,full fine-tune,0.7417,0.7398
+100,1,most common,0.2875,0.1117
+100,1,tfidf,0.7708,0.7621
+100,1,head only,0.7667,0.7625
+100,1,full fine-tune,0.8625,0.8617
+300,1,most common,0.2875,0.1117
+300,1,tfidf,0.8833,0.8842
+300,1,head only,0.8208,0.8214
+300,1,full fine-tune,0.9292,0.93
+50,2,most common,0.2875,0.1117
+50,2,tfidf,0.6583,0.6507
+50,2,head only,0.7292,0.7242
+50,2,full fine-tune,0.725,0.7231
+100,2,most common,0.2875,0.1117
+100,2,tfidf,0.8083,0.8062
+100,2,head only,0.7792,0.7759
+100,2,full fine-tune,0.8125,0.8145
+300,2,most common,0.2875,0.1117
+300,2,tfidf,0.8167,0.8148
+300,2,head only,0.8208,0.8244
+300,2,full fine-tune,0.9,0.906

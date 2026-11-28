@@ -1,0 +1,51 @@
+{
+  "n": 300,
+  "seed": 42,
+  "chosen": "full fine-tune",
+  "settings": {
+    "head only": {
+      "head_only": true,
+      "lr": 0.001,
+      "epochs": 10
+    },
+    "full fine-tune": {
+      "head_only": false,
+      "lr": 5e-05,
+      "epochs": 5
+    }
+  },
+  "validation_mean": {
+    "full fine-tune": 0.9153,
+    "head only": 0.825,
+    "most common": 0.2875,
+    "tfidf": 0.8556
+  },
+  "test": {
+    "full fine-tune": {
+      "accuracy": 0.8917,
+      "macro_f1": 0.8936
+    },
+    "tfidf": {
+      "accuracy": 0.8583,
+      "macro_f1": 0.8581
+    },
+    "most common": {
+      "accuracy": 0.2917,
+      "macro_f1": 0.1129
+    }
+  },
+  "own_messages": {
+    "full fine-tune": {
+      "accuracy": 0.85,
+      "macro_f1": 0.8474
+    },
+    "tfidf": {
+      "accuracy": 0.725,
+      "macro_f1": 0.7098
+    },
+    "most common": {
+      "accuracy": 0.25,
+      "macro_f1": 0.1
+    }
+  }
+}
